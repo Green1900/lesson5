@@ -1,0 +1,31 @@
+body {
+    background-image: url(image.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+h1 {
+    color: white;
+}
+
+p {
+    color: white;
+}
+
+.gr {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}
+
+button {
+    padding: 8px;
+    border-radius: 8px;
+    background-color: rgb(0, 3, 95);
+    transition: background-color 2s 500ms;
+}
+
+.frrr:hover {
+    background-color: cyan;
+}
